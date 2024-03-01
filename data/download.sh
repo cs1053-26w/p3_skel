@@ -4,7 +4,7 @@ unzip tentacle.zip
 cd ../data
 
 cd ../test_materials
-wget https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci76_24w/p3/fabrics_normalized.npy
+wget https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci476_24w/p3/fabrics_normalized.npy
 cd ../data
 
 #wget http://vision.seas.harvard.edu/qsfs/PSData.zip
